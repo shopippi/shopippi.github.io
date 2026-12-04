@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>軍儀｜可以玩《獵人 HUNTER×HUNTER》裡的棋（非官方 App）</title>
+<meta name="description" content="在九乘九棋盤上對弈的雙人棋。棋子最高疊三層，疊得越高走得越遠。電腦有 4 種強度，不用連網就能下的 iPhone App。">
+<meta property="og:title" content="軍儀｜可以玩《獵人 HUNTER×HUNTER》裡的棋（非官方 App）"><meta property="og:description" content="在九乘九棋盤上對弈的雙人棋。棋子最高疊三層，疊得越高走得越遠。電腦有 4 種強度，不用連網就能下的 iPhone App。">
+<meta property="og:image" content="https://shopippi.github.io/gungi/img/zh_TW/ogp.jpg"><meta property="og:type" content="website">
+<meta property="og:url" content="https://shopippi.github.io/gungi/zh-tw/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ja" href="https://shopippi.github.io/gungi/">
+<link rel="alternate" hreflang="en" href="https://shopippi.github.io/gungi/en/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://shopippi.github.io/gungi/zh-tw/">
+<link rel="alternate" hreflang="ko" href="https://shopippi.github.io/gungi/ko/">
+<link rel="alternate" hreflang="x-default" href="https://shopippi.github.io/gungi/en/">
+<link rel="canonical" href="https://shopippi.github.io/gungi/zh-tw/">
+<link rel="icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&family=Zen+Kaku+Gothic+New:wght@400;700&family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#E8E5E0;--washi:#FAF8F3;--sumi:#161311;--room:#100D0B;--dim:#5b534c;--shu:#BE3426;--line:#cfc8bd;
+--mincho:"Shippori Mincho","Noto Serif TC","Noto Serif KR",serif;--gothic:"Zen Kaku Gothic New","Noto Sans TC","Noto Sans KR",system-ui,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--sumi);font:16px/1.9 var(--gothic);overflow-x:hidden}
+:lang(en) body,html:lang(en) body{line-height:1.65}
+a{color:inherit;text-decoration-color:var(--shu);text-underline-offset:.25em}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.mast{display:flex;justify-content:space-between;align-items:baseline;padding:22px 0 14px;border-bottom:1px solid var(--sumi)}
+.mast .brand{font:700 22px/1 var(--mincho);text-decoration:none;letter-spacing:.08em}
+.mast .brand i{font-style:normal;font-size:13px;letter-spacing:.2em;color:var(--shu);margin-left:.9em}
+.mast nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px 18px;font-size:13px}
+.mast nav a{text-decoration:none;color:var(--dim);white-space:nowrap}.mast nav a.on{color:var(--sumi);text-decoration:underline;text-decoration-color:var(--shu)}
+
+/* 表紙：字は左に寄せ、盤は右へはみ出す */
+.cover{position:relative;overflow:hidden}
+.cover .art{width:112%;max-width:none;aspect-ratio:16/8.2;object-fit:cover;object-position:50% 38%}
+.cover .ttl{position:absolute;left:max(28px,calc(50vw - 562px));top:11%;width:36%}
+.cover .kick{font-size:14px;letter-spacing:.14em;border-top:1px solid var(--sumi);padding-top:10px;display:inline-block;padding-right:3em}
+.cover .gun{font:700 clamp(96px,16vw,250px)/1 var(--mincho);margin:.12em 0 0 -.04em;white-space:nowrap}
+
+.lede{display:grid;grid-template-columns:5fr 1fr 6fr;padding:72px 0 88px}
+h1{font:700 clamp(30px,4vw,54px)/1.42 var(--mincho);margin:0;letter-spacing:.02em}
+:lang(en) h1{line-height:1.2;letter-spacing:0}
+.lede .txt{grid-column:3}.lede .txt p{margin:0 0 1.2em;font-size:17px}
+.get{margin-top:2.2em;display:flex;align-items:center;gap:16px;font-size:15px}
+.seal{flex:none;width:44px;height:44px;background:var(--shu);color:var(--washi);font:700 28px/44px var(--mincho);text-align:center}
+
+/* 暗い部屋に灯りがひとつ */
+.room{position:relative;background:var(--room);color:var(--washi);overflow:hidden}
+.room:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 30% 46%,rgba(120,78,40,.5),transparent 70%);pointer-events:none}
+.room .bgk,.sheet .bgk{position:absolute;font:700 min(62vw,860px)/1 "Shippori Mincho",serif;color:#1d1713;right:-.14em;top:-.16em;pointer-events:none;user-select:none}
+.sheet .bgk{color:#e0dcd6;right:auto;left:-.2em;top:.05em}
+.room .wrap,.sheet .wrap{position:relative}
+h2{font:700 15px/1 var(--gothic);letter-spacing:.16em;margin:0 0 40px;padding-top:12px;border-top:1px solid currentColor;display:inline-block;padding-right:4em}
+
+.facts{display:grid;grid-template-columns:4fr 7fr;gap:0 72px;padding-top:80px}
+.facts .shot{align-self:end;margin-bottom:-150px;transform:rotate(-3deg) translateX(-18px);border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.6);border:1px solid #3a302a}
+.facts .body{padding-bottom:84px}
+.fact{padding:26px 0 30px;border-top:1px solid #3d332c}
+.fact:first-of-type{border-top:0;padding-top:0}
+.fact b{display:block;font:700 clamp(54px,7.4vw,104px)/1 var(--mincho);letter-spacing:-.01em;white-space:nowrap}
+.fact b small{font:700 16px var(--gothic);letter-spacing:.1em;margin-left:.8em;color:#c9bfb2}
+.fact p{margin:14px 0 0;max-width:34em;color:#ddd5ca}
+.fact:nth-of-type(2){margin-left:11%}
+
+.sheet{position:relative;overflow:hidden}
+.inside{display:grid;grid-template-columns:7fr 5fr;gap:0 64px;padding-top:96px;padding-bottom:88px}
+.inside .big h3{font:700 clamp(28px,3.4vw,44px)/1.3 var(--mincho);margin:0 0 .5em}
+.inside .big p{font-size:18px;margin:0;max-width:30em}
+.inside .list{margin-top:56px;max-width:560px}
+.inside .side{padding-top:8px}
+.note{padding:18px 0;border-top:1px solid var(--line)}
+.note h3{font:700 20px/1.4 var(--mincho);margin:0 0 4px}.note p{margin:0;color:#3b352f}
+.inside figure{margin:0 -120px 0 0}
+.inside figure img{box-shadow:0 18px 40px rgba(22,19,17,.28)}
+
+.rules{padding-top:88px;padding-bottom:96px}
+.rules dl{margin:0;display:grid;grid-template-columns:minmax(120px,220px) 1fr;max-width:920px}
+.rules dt,.rules dd{margin:0;padding:17px 0;border-top:1px solid #3d332c}
+.rules dt{font:700 21px/1.5 var(--mincho)}.rules dd{color:#ddd5ca}
+.rules dt:first-of-type,.rules dd:first-of-type{border-top:0}
+.rules .after{margin:28px 0 0;font-size:14px;color:#b5aa9c;max-width:920px;padding-left:min(220px,24%)}
+
+.price{display:grid;grid-template-columns:3fr 1fr 6fr;padding:84px 0 40px}
+.price h2{align-self:start;justify-self:start}
+.price .txt{grid-column:3}.price .txt p{margin:0 0 1em;font-size:17px}
+.maker{padding:20px 0 40px;max-width:680px;margin-left:auto}
+.doc{max-width:720px;padding:56px 0 40px;overflow-wrap:anywhere}.doc h1{font-size:clamp(28px,3.4vw,40px);margin-bottom:.8em}
+.doc h3{font:700 19px/1.5 var(--mincho);margin:2em 0 .3em;padding-top:1em;border-top:1px solid var(--line)}
+footer{margin-top:56px;padding:16px 0 40px;border-top:1px solid var(--sumi);font-size:13px;color:var(--dim);display:flex;gap:22px;flex-wrap:wrap}
+footer span{margin-right:auto}
+.disc{margin:48px 0 0;font-size:11px;line-height:1.6;color:var(--dim);opacity:.75}.src{color:var(--dim)}
+
+@media (max-width:820px){
+.wrap{padding:0 20px}
+.cover .ttl{position:static;width:auto;padding:26px 20px 0}
+.cover .gun{font-size:34vw}
+.cover{background:#d0cdc8}.cover .art{aspect-ratio:1/1.04;width:118%;max-width:none;margin-top:10px;object-position:50% 50%}
+.lede,.price{display:block;padding:44px 0 56px}.lede .txt{margin-top:28px}
+.facts{display:flex;flex-direction:column;padding-top:56px}.facts .body{padding-bottom:36px}.facts .shot{order:2}
+.fact:nth-of-type(2){margin-left:0}
+.facts .shot{width:74%;align-self:flex-end;margin:0 0 -90px 0;transform:rotate(3deg) translateX(34px)}
+.inside{display:block;padding-top:60px;padding-bottom:56px}.inside figure{margin:40px -44px 0 0}
+.inside .list{margin-top:36px}
+.rules{padding-top:60px;padding-bottom:64px}.rules dl{display:block}.rules dd{border-top:0;padding-top:0}.rules dt{padding-bottom:4px}
+.rules dt:first-of-type{padding-top:0}.rules .after{padding-left:0}
+.price h2{margin-bottom:24px}
+.mast .brand i{display:none}
+}
+</style></head>
+<body>
+<div class="wrap"><header class="mast"><a class="brand" href="../zh-tw/index.html">軍儀<i>GUNGI</i></a><nav><a lang="ja" href="../index.html">日本語</a> <a lang="en" href="../en/index.html">English</a> <a class=on lang="zh-Hant-TW" href="../zh-tw/index.html">繁體中文</a> <a lang="ko" href="../ko/index.html">한국어</a></nav></header></div>
+
+<section class="cover">
+<div class="ttl"><span class="kick">立體策略棋</span><div class="gun" aria-hidden="true">軍儀</div></div>
+<picture><source media="(max-width:820px)" srcset="../img/board-tall.jpg"><img class="art" src="../img/board.jpg" alt="木頭棋盤上，黑白棋子疊成兩層、三層"></picture>
+</section>
+<div class="wrap"><section class="lede">
+<h1>棋子上面，<br>還能再放棋子。</h1>
+<div class="txt"><p class="src">讓你用市售版規則，玩漫畫《獵人 HUNTER×HUNTER》中登場的棋「軍儀」的非官方 App。</p><p>軍儀是在九乘九棋盤上對弈的雙人棋。乍看像將棋，但棋子可以疊起來。疊上去的棋子變高，越高走得越遠；比自己高的棋堆，疊不上去，也吃不了。</p><p>這個 App 可以一個人跟電腦下，也可以兩個人共用一支 iPhone 下。不需要網路。</p><div class="get"><span class="seal" aria-hidden="true">儀</span><span>App Store 上架準備中。</span></div></div>
+</section></div>
+<section class="room"><div class="bgk" aria-hidden="true">型</div><div class="wrap facts">
+<img class="shot" loading="lazy" src="../img/zh_TW/demo.jpg" alt="對局中的畫面">
+<div class="body"><h2>實際量出來的數字</h2><div class="fact"><b>1,328<small>局</small></b><p>布陣圖鑑裡的成績，是讓電腦自己對下 1,328 局算出來的。每種布陣先手、後手各 64 局，誤差大約 ±12%。這不是人類對局的勝率。</p></div><div class="fact"><b>51.0<small>%</small></b><p>這是先手的勝率（576 局）。先走看起來比較有利，但在現在的電腦之間，幾乎沒有差別。</p></div><div class="fact"><b>54 / 54<small>題</small></b><p>最強的電腦能解開將死題庫的全部 54 題：一步、兩步、三步的將死，還有怎麼走才不會被將死的防守題。</p></div></div>
+</div></section>
+<section class="sheet"><div class="bgk" aria-hidden="true">積</div><div class="wrap inside">
+<div><h2>App 裡有什麼</h2><div class="big"><h3>電腦有 4 種強度</h3><p>最弱的會漏看將死，這是故意做的。最強的在下每一手之前，會把三步以內的將死全部找過一遍。比較強的兩個還會在對局中開口，口氣差很多。</p></div><div class="list"><div class="note"><h3>第一次玩</h3><p>不懂規則沒關係。第一課只要把兵往前走一格。</p></div><div class="note"><h3>布陣圖鑑</h3><p>開局布陣的型，加上各自的成績。選好就能直接開局。</p></div><div class="note"><h3>名局重現</h3><p>把一局被當成傳說流傳的棋重新排出來，關鍵的地方用窮舉搜尋一一驗證。五個關鍵處裡，和傳說一致的只有一個。這一點也寫在解說裡。</p></div><div class="note"><h3>打譜</h3><p>下完的棋，一手一手唸給你聽。</p></div><div class="note"><h3>語言</h3><p>繁體中文、日本語、English、한국어。</p></div></div></div>
+<div class="side"><figure><img loading="lazy" src="../img/zh_TW/formations.jpg" alt="布陣圖鑑的列表"></figure></div>
+</div></section>
+<section class="room"><div class="wrap rules"><h2>規則速覽</h2><dl><dt>勝利條件</dt><dd>吃掉對手的帥就贏。無棋可走的一方、認輸的一方判負。</dd><dt>布陣與完成</dt><dd>先放帥，再輪流把任意棋子放進己方前 3 排。不再放時宣告「完成」。後手宣告完成後對局開始。</dd><dt>移動・吃子</dt><dd>每回合走 1 手。走到敵子上就是「吃子」。被吃的棋子離開棋盤，不會變成手駒。</dd><dt>疊</dt><dd>把棋子疊在另一枚上，己方、敵方都可以疊。只有最上面的棋子能動。層數越高，走得越遠。</dd><dt>疊的規則</dt><dd>比自己高的棋塔，不能疊也不能吃。棋塔在上級最高 3 層，其他級別最高 2 層。</dd><dt>打入</dt><dd>不移動棋子，改把 1 枚手駒打到盤上。最遠只能打到己方最前方棋子所在的那一排，打在空格或己方棋子上（不可打在帥上）。</dd><dt>倒戈</dt><dd>謀將疊上去時，可讓正下方與再下一層的敵子變成己方棋子。限手駒中有同種棋子時。</dd><dt>將軍</dt><dd>帥下一手就會被吃的狀態。不應將不算犯規，但帥被吃就輸。</dd><dt>和局</dt><dd>同一局面出現 4 次即為和局。</dd></dl><p class="after">以上和 App 內的規則手冊是同一份文字。各棋子的走法，在 App 裡長按棋子就能看到。</p></div></section>
+<div class="wrap"><section class="price"><h2>費用</h2><div class="txt"><p>免費遊玩，會有廣告，但對局進行中不會出現。</p><p>買斷版只要買一次：沒有廣告、布陣可自動擺好、可儲存 10 組自己的布陣、貼圖全部開放。</p></div></section>
+<!-- 作り手のひとこと：tools/build_site.py の MAKER_NOTE にオーナーが書くと、ここに出る --></div>
+
+<div class="wrap"><p class="disc">非官方愛好者作品，與原作權利方無關。</p><footer><span>© 2026 軍儀</span><a href="../zh-tw/privacy.html">隱私權政策</a><a href="../zh-tw/support.html">支援</a></footer></div>
+</body></html>
